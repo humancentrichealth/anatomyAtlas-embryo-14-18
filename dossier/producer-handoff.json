@@ -1,0 +1,902 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "EMBRYO-14-18",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2",
+  "producer": "w67-p2-embryo-cs14-cs18",
+  "candidateRun": "canonical",
+  "geometryAttempt": "d",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.hmc",
+  "candidateMember": "outputs/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.10d",
+  "fieldMember": "outputs/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.sdfb",
+  "meshTriangleCount": 24254,
+  "reopenMatch": true,
+  "sections": [
+    {
+      "sectionKey": "oblique-pharyngeal-foregut",
+      "plane_abcd": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0,
+        -0.0148492424049175
+      ],
+      "label": "Oblique pharyngeal foregut and pouch space",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/pharyngeal-pouch-foregut-lumen.10d",
+        "sha256": "483cbdbdad7c90a4ddc21dfd69c0e0f24e87e474cf129d806b3be50af7c4bcda",
+        "bytes": 731584
+      },
+      "sourceShaBound": true,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/oblique-pharyngeal-foregut.json",
+        "sha256": "9da230999458d7b1942c55d95728e99078fc6668eae360f12dcb018f8d0720f4",
+        "bytes": 1307
+      },
+      "reportedLumen": [
+        {
+          "first_index": 642942,
+          "index_count": 8592,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#pharyngeal-pouch-foregut-lumen",
+          "semantic_id_hex": "06e76d8e9e7672f4",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 495198,
+          "index_count": 147744,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#cs18-organogenesis-composite-wall",
+          "semantic_id_hex": "0f2deb4471973faf",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              -0.0005471600335633883,
+              0.021547160033563387,
+              0.0163672718967331
+            ],
+            "areaMm2": 103.22667709029271,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 103.22667709029271
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.0025623817131046472,
+              0.02356238171310465,
+              0.00913130372362016
+            ],
+            "areaMm2": 1954.155561459758
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              -0.0005471600335633883,
+              0.021547160033563387,
+              0.0163672718967331
+            ],
+            "areaMm2": 103.22667709029271
+          }
+        ],
+        "netTissueAreaMm2": 1850.9288843694653
+      },
+      "wall_triangles": 49248,
+      "lumen_triangles": 2864,
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#pharyngeal-pouch-foregut-lumen",
+      "rosterControl": "midsagittal-pharyngeal-foregut",
+      "planeAngleDegrees": 45,
+      "parallelOffsetMetres": null
+    },
+    {
+      "sectionKey": "coronal-prosencephalic-mesencephalic",
+      "plane_abcd": [
+        0,
+        0,
+        1,
+        -0.00137
+      ],
+      "label": "Posterior coronal plane through the connected forebrain and midbrain vesicle space",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/prosencephalic-mesencephalic-vesicle-lumen.10d",
+        "sha256": "e79f4b051ab8eaa5ac727da546f30a4b0fc8b8653d68fa1a6982904667c3b9c7",
+        "bytes": 292224
+      },
+      "sourceShaBound": true,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/coronal-prosencephalic-mesencephalic.json",
+        "sha256": "5610c2f36215f0a2221256aca4a8755a15e1be4d51b6b64a8b074b14f23ba677",
+        "bytes": 1273
+      },
+      "reportedLumen": [
+        {
+          "first_index": 101475,
+          "index_count": 6618,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#prosencephalic-mesencephalic-vesicle-lumen",
+          "semantic_id_hex": "0beeec9b5e465b96",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 75117,
+          "index_count": 26358,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#registered-cranial-wall",
+          "semantic_id_hex": "07afdc091e6e5560",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              -6.127455882370588e-07,
+              0.047914604796807043,
+              0.00137
+            ],
+            "areaMm2": 319.88015276555,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 319.88015276555
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -1.9007932965700594e-06,
+              0.04738026253725982,
+              0.00137
+            ],
+            "areaMm2": 1621.09636714205
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              -6.127455882370588e-07,
+              0.047914604796807043,
+              0.00137
+            ],
+            "areaMm2": 319.88015276555
+          }
+        ],
+        "netTissueAreaMm2": 1301.2162143765
+      },
+      "wall_triangles": 8786,
+      "lumen_triangles": 2206,
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#prosencephalic-mesencephalic-vesicle-lumen",
+      "rosterControl": null,
+      "planeAngleDegrees": 0,
+      "parallelOffsetMetres": 0.00137
+    },
+    {
+      "sectionKey": "coronal-unilateral-optic-intraretinal-cleft",
+      "plane_abcd": [
+        0,
+        0,
+        1,
+        -0.0166
+      ],
+      "label": "Registered coronal optic intraretinal cleft beside the lens-facing cup",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/optic-cup-intraretinal-ventricle-lumen.10d",
+        "sha256": "7806d219ae861238ec9c26c2bcc072a91122292b43acd39f556b9e1984b8321b",
+        "bytes": 256448
+      },
+      "sourceShaBound": true,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/coronal-unilateral-optic-intraretinal-cleft.json",
+        "sha256": "0178d6130768582d100c2c7b8a8fa7967d1d0f08e9f521e9a2085e0e315c96dc",
+        "bytes": 1269
+      },
+      "reportedLumen": [
+        {
+          "first_index": 99489,
+          "index_count": 4614,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#optic-cup-intraretinal-ventricle-lumen",
+          "semantic_id_hex": "09abacd61ed08e93",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 87663,
+          "index_count": 11826,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#bilaminar-optic-cup-wall",
+          "semantic_id_hex": "04109dc9b221a8bf",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.012280312734946881,
+              0.043000000216920034,
+              0.0166
+            ],
+            "areaMm2": 21.87836593735,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 21.87836593735
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.013161350857050289,
+              0.042999999857272486,
+              0.0166
+            ],
+            "areaMm2": 78.66246757325
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.012280312734946881,
+              0.043000000216920034,
+              0.0166
+            ],
+            "areaMm2": 21.87836593735
+          }
+        ],
+        "netTissueAreaMm2": 56.7841016359
+      },
+      "wall_triangles": 3942,
+      "lumen_triangles": 1538,
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#optic-cup-intraretinal-ventricle-lumen",
+      "rosterControl": "coronal-optic-otic-vesicles",
+      "planeAngleDegrees": 0,
+      "parallelOffsetMetres": -0.0014
+    },
+    {
+      "sectionKey": "axial-mesonephric-coelom",
+      "plane_abcd": [
+        0,
+        1,
+        0,
+        0.0054
+      ],
+      "label": "Exact axial mesonephric and truncal coelomic section",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/intraembryonic-truncal-coelom.10d",
+        "sha256": "a3fd5ce1dfdefac4d3a33e149e8f0f658e066d33a8c333b22ff7634020b5bbbd",
+        "bytes": 322688
+      },
+      "sourceShaBound": true,
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/axial-mesonephric-coelom.json",
+        "sha256": "a273a1f571f2840fc31e20e0fb3a127b25b7696d9dfea96c7cf1d7f73872c0d8",
+        "bytes": 1282
+      },
+      "reportedLumen": [
+        {
+          "first_index": 274551,
+          "index_count": 13770,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#intraembryonic-truncal-coelom",
+          "semantic_id_hex": "0a4f62ffdbb5ad86",
+          "surface_region": 2
+        }
+      ],
+      "reportedWall": [
+        {
+          "first_index": 207903,
+          "index_count": 66648,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#registered-mesonephric-trunk-wall",
+          "semantic_id_hex": "0bcb9e2366e6387a",
+          "surface_region": 1
+        }
+      ],
+      "nativeContours": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              6.530544130070449e-08,
+              -0.0054,
+              0.01221390869841037
+            ],
+            "areaMm2": 186.92769058155,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 186.92769058155
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -3.543133963705713e-06,
+              -0.0054,
+              0.007479693772469979
+            ],
+            "areaMm2": 1110.12925218545
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              6.530544130070449e-08,
+              -0.0054,
+              0.01221390869841037
+            ],
+            "areaMm2": 186.92769058155
+          }
+        ],
+        "netTissueAreaMm2": 923.2015616039
+      },
+      "wall_triangles": 22216,
+      "lumen_triangles": 4590,
+      "compartmentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2#intraembryonic-truncal-coelom",
+      "rosterControl": "axial-mesonephric-coelom",
+      "planeAngleDegrees": 0,
+      "parallelOffsetMetres": 0
+    }
+  ],
+  "exactControls": {
+    "midsagittal-pharyngeal-foregut": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "coronal-optic-otic-vesicles": [
+      0,
+      0,
+      1,
+      -0.018
+    ],
+    "axial-mesonephric-coelom": [
+      0,
+      1,
+      0,
+      0.0054
+    ]
+  },
+  "observations": [
+    "Five separately retained Carnegie envelopes preserve stage differences in arch contours, relative limb plates and late digital relief.",
+    "The foregut has a pouch-bearing finite cast. The exact midsagittal control intersects multiple named spaces. Its labeled companion isolates the true foregut at a 45-degree rotation.",
+    "The registered 48-grid optic-only carrier contains the identical oriented intraretinal boundary embedded in the complete embryo. The coronal optic companion isolates the true optic cleft independently of lens and otic context.",
+    "The exact axial mesonephric control picks the real CS18 coelomic space under its own fourth IRI, with paired bordering mesonephric ridge tissue.",
+    "The full embryo native mesh retains the four enclosed anatomical sample boundaries and seals all four IRIs in CBLD with native SKL2 children."
+  ],
+  "openScope": [
+    "Five original, staged external teaching envelopes preserve Carnegie ordering. The CS18 internal model is a representative finite organogenesis sample derived from reference stage anatomy.",
+    "Crown–rump reference intervals describe historical stage populations. Display geometry has a teaching scale with enlarged small compartments and no linkage to a donor.",
+    "Pharyngeal external arches are strongest early and regress from the cervical surface as development proceeds. Pouch regions in the CS18 field represent a sampled pharyngeal foregut with finite cranial and caudal limits.",
+    "The intraretinal space lies between opposing optic cup layers. The lens compartment and otic vesicle have separately addressable morphology and their contents are outside that pick.",
+    "The accompanying lens sequence represents an open early pit, a closed early vesicle, and a later fiber-filled lens form. Fine retinal differentiation, a continuous developmental solver, and vascular perfusion are outside the model.",
+    "The mesonephric ridges are paired dorsal tissue. The fourth named region is the surrounding intraembryonic truncal coelomic compartment, with finite sampled boundaries and no inferred downstream connections."
+  ],
+  "nativeReview": [
+    "The front view shows bilateral attached limb plates and the retained juvenile facial and pharyngeal contour.",
+    "The side view shows the proportionally large cranial dome, ventral prominence and curled caudal axis.",
+    "The three-quarter view shows the adjacent head and trunk domains, connected limb plates and retained dorsal outline.",
+    "Stage overlays trace progression from early limb buds to broader distal plates and incipient hand and foot relief."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/coronal-optic-otic-vesicles-preview/front-view-assumed.png",
+      "sha256": "b74c0263b5f8e005f3ef7c4ad19cd64878ce121cd4106568675a3b110b4830e9",
+      "bytes": 365551
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs14-open-lens-pit-preview/side-view-assumed.png",
+      "sha256": "561bd0497169457768ada520822149063e1d125eda8b7ad8c58d5d682d0b950a",
+      "bytes": 107206
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs14-preview/three-quarter-view-assumed.png",
+      "sha256": "513eddd34e560ff656ab352d01b8c16fb0d400749cb18804fcb12046881101c6",
+      "bytes": 392718
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs15-lens-vesicle-dissection-preview/front-view-assumed.png",
+      "sha256": "4542de1ce6039286e805d1edc02177cac102c2246117a0684482656a27276962",
+      "bytes": 103106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs15-preview/three-quarter-view-assumed.png",
+      "sha256": "14ade5b6b231d7657bd344c30b8e0aa1e666e1ada2018acf271e4332d73f54a2",
+      "bytes": 403591
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs16-preview/three-quarter-view-assumed.png",
+      "sha256": "eea6976f516e16afcebe927d532ca1adb3d30aea50fcce05832cc345b07fb33c",
+      "bytes": 426723
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs17-preview/three-quarter-view-assumed.png",
+      "sha256": "2a225bb1a9bea3b89b4a195c4c5ceb3ffa1de9b7c929458ad26fc9b4063f6c1b",
+      "bytes": 447178
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs18-lens-fiber-stage-preview/three-quarter-view-assumed.png",
+      "sha256": "7699e705ce065c53fd546300db95e111a0d3c5d4e653dca97762d7eff7a56b53",
+      "bytes": 97058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/cs18-preview/three-quarter-view-assumed.png",
+      "sha256": "43f395c9c9f1bc7ca625c00914361a24f0bb1669ddbf4bac450ec6b2f9028d30",
+      "bytes": 442827
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/foregut-and-pouches-preview/front-view-assumed.png",
+      "sha256": "6fc25b22ed139d8ffb1a7f4d187ced62de1e5f20c4f80c4dac28b75d95c64dc3",
+      "bytes": 164103
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/midsagittal-pharyngeal-foregut-preview/side-view-assumed.png",
+      "sha256": "43a6b0062fcb0a75392c6aa9a5c3df56eb4bb53f35dc393ddf9ece7702c49cda",
+      "bytes": 328004
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/optic-cup-sectional-preview/front-view-assumed.png",
+      "sha256": "b49a292381f4614f0bef5d93039447621e6d648f52a00193e10599264cb3450b",
+      "bytes": 149725
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/paired-mesonephric-ridges-preview/front-view-assumed.png",
+      "sha256": "cbcb6bca1e8a4695a2ace063906a1040a8d4aa9efd4baa240945be10273d0ac7",
+      "bytes": 118524
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/registered-optic-lens-and-otic-context-preview/three-quarter-view-assumed.png",
+      "sha256": "3cfdfdb6ea70dd166220c93c4c9f5591a840a34f15272f0a5c0134ff05d922bf",
+      "bytes": 206676
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/details/source.vibe",
+      "sha256": "7d931dc3c74b2409635788dddbb18414493e38818a596bc137c2ff66f8a77457",
+      "bytes": 966312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/digital-plates/cs14-upper-right-preview/front-view-assumed.png",
+      "sha256": "027faae7066fac6d65e3fa71f3c4b341032ad251aa44287f538130fde8516430",
+      "bytes": 89902
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/digital-plates/cs15-upper-right-preview/front-view-assumed.png",
+      "sha256": "d2872bae9706d13cb73f78ac0b5a31b19990bc4b4b9e48bc3ad632a94ecb7477",
+      "bytes": 91436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/digital-plates/cs17-upper-right-preview/front-view-assumed.png",
+      "sha256": "afb1af865393073cb9d2056947c8b0b7a68bf2103c04bf78040664ef19b9025d",
+      "bytes": 100381
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/digital-plates/cs18-lower-right-preview/front-view-assumed.png",
+      "sha256": "51b3fb5564af6e9309d27aeb6bbf4ad53e1d8df0ed2de574f6d2b6cf112fc65f",
+      "bytes": 104672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/digital-plates/cs18-upper-right-preview/front-view-assumed.png",
+      "sha256": "bc6d0b6d9eb4ed7c0714964088ab6157b494649066e1251357d65c87a6cfd181",
+      "bytes": 106842
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/digital-plates/source.vibe",
+      "sha256": "6e01da0f943bf0c12f247ae0c3b4bbfc1aceeccf5c4a2152b1aea88724ec71db",
+      "bytes": 269193
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/field-0/source.vibe",
+      "sha256": "536500f1e24a14fbd4f56caf83ebcebc0c75c67c53f8fbcdf294a243933e8917",
+      "bytes": 348454
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/field-1-head/source.vibe",
+      "sha256": "056412d2d351f2472323549899d71f0fb703e46cf739a118492fab58f6ef4e8e",
+      "bytes": 67017
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/field-2/source.vibe",
+      "sha256": "d2b7a5041d608b9011d05c7b4951a0a2fc91873e17d4173477360d693a90cab8",
+      "bytes": 87502
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/field-3-trunk-tight/source.vibe",
+      "sha256": "ead169ac88acf4ab505d1087b04e0166759fe19e11b6699e08c4a71fdf9a06f7",
+      "bytes": 30155
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/geometry/export/optic_slit.10d",
+      "sha256": "142a76a9dffccf15265f306ad86b54f8783ddc2f2384cc38c79d3fce1a647387",
+      "bytes": 60352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/geometry/export/wall_mesh.10d",
+      "sha256": "6c09d50f475da50caa4fa6a3f5362e41efd64570c0c28f99298a5921405d56fd",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/geometry/geometry-gate.json",
+      "sha256": "0a784546e656c2c8151e0f01bd535207b6c34da27b0c75c20bc8a034a1450412",
+      "bytes": 10961
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/attempts/d/geometry/source.vibe",
+      "sha256": "465ef1e40456269e2bec12396aa636e15f84d8f6184ac5abbfdebb995973b7cf",
+      "bytes": 341059
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/author.py",
+      "sha256": "848f04db48d510e1b758bb066f336341a49ab1932d2631517bd888f54ef0b210",
+      "bytes": 85704
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/authorship.n3",
+      "sha256": "74c8e533f7fa2849da00d1c196b9887bc178500cbcc13b57539191ba842124aa",
+      "bytes": 1089
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/cavity-iri-gate.json",
+      "sha256": "5c6830d24eea0c686e8091e1c11eff47ea9b60b7be14f0430600095f48de1082",
+      "bytes": 14784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/developmental-series.json",
+      "sha256": "7f8ab7fbcb3e451a5ce07bff7220572d50571a33ce7c0c214ddc147043f1cdcf",
+      "bytes": 4230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/element.n3",
+      "sha256": "bc5d7588e15a7a23af772862af0ceb10ac79ffe4c3cf0c2cd3c5c9a1a09a4c5e",
+      "bytes": 7174
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/element.q42",
+      "sha256": "2e74fcca9bad72fb4fbf5cd6bb6fc3ddba96597a78aed724de1fc1e6215d9b64",
+      "bytes": 10294
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/element.shacl.ttl",
+      "sha256": "3796bdc7077248ffc33a6dc794f98afd078407bea558d24ca7990fd31d262999",
+      "bytes": 1421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/element.shex",
+      "sha256": "cd15f11171456f218bcc02e29550d2a32fbc821e839737a54485fad4437f094e",
+      "bytes": 529
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/controls/coronal-optic-otic-vesicles.10d",
+      "sha256": "885d6edef78a6657a976a63954185dcac48497eec96d0ea19876a0abf68857e9",
+      "bytes": 189696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/controls/midsagittal-pharyngeal-foregut.10d",
+      "sha256": "c3d4589c3a35f872e1038673195f62224679ac1dd62e99ed5a8b21e921541ae5",
+      "bytes": 103232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/brain-vesicle-space.10d",
+      "sha256": "de292e75ce42fa4e9fec67b2d850ef2fa4e51da6fad59504f78d85ed727e1c22",
+      "bytes": 28160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/cs14-open-lens-pit.10d",
+      "sha256": "9c2de1c0310ea145fc75a38357b3ae56c068cfbb9a59a1c2a9077341c99d694a",
+      "bytes": 28160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/cs15-closed-lens-vesicle.10d",
+      "sha256": "45f373a4aeda341ab2461cbbd459ae6b6eac7563f74d6955d98e00d7e746c529",
+      "bytes": 22400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/cs15-lens-vesicle-dissection.10d",
+      "sha256": "7ce5999103767021bffe1ed1ae2ff5433fbeb041d3cf47ec2cbe7ce318959eb1",
+      "bytes": 15936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/cs18-lens-fiber-stage.10d",
+      "sha256": "cede42bae09c09c1273ae4cbcecb40fe7643d36288d75ba2b83badb2054f0201",
+      "bytes": 14208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/foregut-and-pouches.10d",
+      "sha256": "6fa7f798f1a1afb126bcb52bb9e8a602f5a9137029a7d7003109b6080429f396",
+      "bytes": 24128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/optic-cup-sectional.10d",
+      "sha256": "a18a8f2786165c2ce2d0f0945f5cd07d60961f2e6b48ee79bfa048934bef09d3",
+      "bytes": 49856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/optic-cup.10d",
+      "sha256": "f1225bda2230d54e7b862031195694f075e4b91461261bdbcc0e5cbb6e406eff",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/otic-vesicle.10d",
+      "sha256": "9ef508284929757a80ddd48fa10763ac797fbe153de5655381680be254560ddd",
+      "bytes": 14208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/paired-mesonephric-ridges.10d",
+      "sha256": "3bbd177f12e10911df04d71128624cbcee154a11bea739ec2f27cad96ce12632",
+      "bytes": 26240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/details/registered-optic-lens-and-otic-context.10d",
+      "sha256": "cf986c6d705dd0a8ad34232999e2ad7f69b6ccd8cb140f452f626d5457ff7427",
+      "bytes": 101824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs14-lower-right.10d",
+      "sha256": "d2b3917965df7fa79061a213640f045e467ba149481c63c60b29b9fa75c29efb",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs14-upper-right.10d",
+      "sha256": "a12a19babea63b9510e7333d4bf2a62ddce144d206426c5612573952e13ac7ed",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs15-lower-right.10d",
+      "sha256": "62e66ee9ea0dec96128a29a1c5465bbf1c7bf72f00013c9002724923b28cbc55",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs15-upper-right.10d",
+      "sha256": "0736098c198c4133902131a24713dd1e3818a7c4d97c166e2bfc8b62fc6526c4",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs16-lower-right.10d",
+      "sha256": "6f7ccc397da4e316e3cd555cc258fbe1345a330da940964125504f798a23cf48",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs16-upper-right.10d",
+      "sha256": "674f27df0e53e1a72357494019d0c8785f0e8d21431ab0704632c0edb7b85805",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs17-lower-right.10d",
+      "sha256": "f96459c35f335a1c15347fa1b029e4ad8ea32d01485379986ebe701e189d75d2",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs17-upper-right.10d",
+      "sha256": "a9ebbe026f9c42144f33ac7d892d16756017a4e65cfd78877d28297fc1494326",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs18-lower-right.10d",
+      "sha256": "e8ccdc604a4263485fd41189d67d6c920a78d783d21495e86ebf24a42c70737d",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/digital-plates/cs18-upper-right.10d",
+      "sha256": "c0cb182011ab6bb31095bbb1595ad94b35728ffc2d59d61dce9cbbc618c8b04f",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.10d",
+      "sha256": "8a47f9c70cc403690a73befad6a9271e806c8be4672012ecec1786ff4e016fdb",
+      "bytes": 739008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.sdfb",
+      "sha256": "7cf4a2aeaba0a0c2a407e246b536e1f930fba446fbd9866b0d615ef0c75d1bc2",
+      "bytes": 509248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/intraembryonic-truncal-coelom.10d",
+      "sha256": "a3fd5ce1dfdefac4d3a33e149e8f0f658e066d33a8c333b22ff7634020b5bbbd",
+      "bytes": 322688
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/intraembryonic-truncal-coelom.sdfb",
+      "sha256": "5504bb0f5964d1ad1809b3814a5fda47f835694981c33a38f1441e3865d83f7b",
+      "bytes": 284608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/optic-cup-intraretinal-ventricle-lumen.10d",
+      "sha256": "7806d219ae861238ec9c26c2bcc072a91122292b43acd39f556b9e1984b8321b",
+      "bytes": 256448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/optic-cup-intraretinal-ventricle-lumen.sdfb",
+      "sha256": "06d3d20942db2e459874a18342642d97f546b58ac3cf42377bd1d1d65b4867e4",
+      "bytes": 175168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/pharyngeal-pouch-foregut-lumen.10d",
+      "sha256": "483cbdbdad7c90a4ddc21dfd69c0e0f24e87e474cf129d806b3be50af7c4bcda",
+      "bytes": 731584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/pharyngeal-pouch-foregut-lumen.sdfb",
+      "sha256": "7cf4a2aeaba0a0c2a407e246b536e1f930fba446fbd9866b0d615ef0c75d1bc2",
+      "bytes": 509248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/prosencephalic-mesencephalic-vesicle-lumen.10d",
+      "sha256": "e79f4b051ab8eaa5ac727da546f30a4b0fc8b8653d68fa1a6982904667c3b9c7",
+      "bytes": 292224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/prosencephalic-mesencephalic-vesicle-lumen.sdfb",
+      "sha256": "11c4f5554617245cebde2e854165f03d1b185a055ec098cc71242e3b55e4e121",
+      "bytes": 214336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/axial-mesonephric-coelom.json",
+      "sha256": "a273a1f571f2840fc31e20e0fb3a127b25b7696d9dfea96c7cf1d7f73872c0d8",
+      "bytes": 1282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/coronal-prosencephalic-mesencephalic.json",
+      "sha256": "5610c2f36215f0a2221256aca4a8755a15e1be4d51b6b64a8b074b14f23ba677",
+      "bytes": 1273
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/coronal-unilateral-optic-intraretinal-cleft.json",
+      "sha256": "0178d6130768582d100c2c7b8a8fa7967d1d0f08e9f521e9a2085e0e315c96dc",
+      "bytes": 1269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/sections/oblique-pharyngeal-foregut.json",
+      "sha256": "9da230999458d7b1942c55d95728e99078fc6668eae360f12dcb018f8d0720f4",
+      "bytes": 1307
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/stages/cs14.10d",
+      "sha256": "03d51d15d139fbe93acce2cc21ec4be1e729296917912535521a6c1ba3d58da7",
+      "bytes": 105536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/stages/cs15.10d",
+      "sha256": "acf30b7cdf098f4c1c9ac2cb1287ee2e5ca3c0f84b7af1859d1a2f9a3ea4dcc0",
+      "bytes": 105536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/stages/cs16.10d",
+      "sha256": "80017ec6e467b234227af615fafb8073b36b2a8f6fd674258020ce82ccf29dcd",
+      "bytes": 105536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/stages/cs17.10d",
+      "sha256": "d25cf47a031fa9165257384eced13e5598ee68de47bda8419ff7d6e04019a58f",
+      "bytes": 105536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/export/stages/cs18.10d",
+      "sha256": "e50e33af1443a38007cf195f6a56694d5ae32e00cf8d03536e99fa98847b8592",
+      "bytes": 105536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/field-topology.json",
+      "sha256": "3062189fc2d2f303d5695fd4bd615d943148389ced893f2f32df1d6551bcac4b",
+      "bytes": 5156
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/hmc-member-evidence.json",
+      "sha256": "25fcd4afd02029f8360fa7bbe24f366c9546f74b766bbb1909d5cddcf70aaed9",
+      "bytes": 7424
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.hmc",
+      "sha256": "cf7b3525a7713f474d9d9b5b42d1b27c99464d44c3b7b43bb46576f1b9556e05",
+      "bytes": 17153268
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.q42",
+      "sha256": "433582086e808c987b4437c8f340371c1087c54249ab1bcd43022a502a550528",
+      "bytes": 10294
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/manifest.q42.yaml",
+      "sha256": "c36006158fc369c72d1fa8684a7a7bfdde1dfe34488849f2fd1c3652b1476211",
+      "bytes": 4610
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/model-validation.json",
+      "sha256": "073c46755b4d2527406071898f716b810079c4a0d63534868d513f3934b59a3b",
+      "bytes": 7659
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/parameter-ledger.json",
+      "sha256": "78ba0f971da3bcd64934b799652b630561ef7c91da570e28246f6a4967943f1c",
+      "bytes": 5106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/partonomy-rules.n3",
+      "sha256": "011b8e5a62c7c50985db5390ab5a5b8709a417c852222fc6172604e2d75bcac7",
+      "bytes": 855
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "abfb6e4a4886f9fbc51bbf3ffcc1fcb8066618242bd96ad855db4f6792db459a",
+      "bytes": 422106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/preview/review-receipt.json",
+      "sha256": "66987ac2fedfeac6671db8e8a86b3836e7755f51c1cab27da869ab0075da7d5e",
+      "bytes": 4003
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "3419eddc221a04eedaef4fff15c672464536fee60f69fd43944ea802bd4cda97",
+      "bytes": 371677
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "41ea4a7214bd843cc1e09fc7b001e66a0850c71a2b82b8369f45bd8b2c39fe0e",
+      "bytes": 444884
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/producer-visual-review.json",
+      "sha256": "1bdb01c3b7683b357d1afb5437e482c254947119ce5e75929251109aedc85aef",
+      "bytes": 14586
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/repack.vibe",
+      "sha256": "b95ed299ae1e245878d3dc702978c47cb686515660180b9de57007db48a5f300",
+      "bytes": 4974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/rights/authorship.n3",
+      "sha256": "74c8e533f7fa2849da00d1c196b9887bc178500cbcc13b57539191ba842124aa",
+      "bytes": 1089
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/same-frame-optic-registration.json",
+      "sha256": "bbb5b0594cc1f0bdd12a99cee653e05046b667cbd0192dd28d89b68deb8ed55d",
+      "bytes": 6772
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/semantic-parity.json",
+      "sha256": "0295d7b04b552328ca902f1bb1d1657dfbd92122499124be5aad3e66dbcdbc55",
+      "bytes": 217326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/source-register.json",
+      "sha256": "796b8cbf891958488964d9a59bf86178ca6a1944ea8f18d9e2ed17f19add536d",
+      "bytes": 5226
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/source.vibe",
+      "sha256": "536500f1e24a14fbd4f56caf83ebcebc0c75c67c53f8fbcdf294a243933e8917",
+      "bytes": 348454
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/species.md",
+      "sha256": "88740d6d581ccf63cf8fefe11d55de7238d4500bf12d74dc0c78c0bb13521e5f",
+      "bytes": 1956
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/strict/human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.hmc",
+      "sha256": "cf7b3525a7713f474d9d9b5b42d1b27c99464d44c3b7b43bb46576f1b9556e05",
+      "bytes": 17153268
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/embryo-cs14-cs18-r2/canonical/verify-native.json",
+      "sha256": "941b32912232fd75d0d5a3911eba086e7f2e9e30d7e15f2b1561f47313dad0d2",
+      "bytes": 13761
+    }
+  ]
+}

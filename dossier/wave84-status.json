@@ -1,0 +1,9 @@
+{
+  "job": "EMBRYO-14-18",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The CS14\u2013CS18 portfolio shows pharyngeal arches, optic cup, mesonephric ridge and digital plate differentiation.",
+  "openScope": "Stage boundaries, donor-specific anatomy and clinical review remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2"
+}

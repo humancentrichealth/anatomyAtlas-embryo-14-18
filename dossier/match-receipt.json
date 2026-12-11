@@ -1,0 +1,1257 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2",
+  "handoff_bytes": 41321,
+  "handoff_sha256": "b1403ab92950206edb877f769969c5bda17cd541d191b846700db0064e8533f1",
+  "checked_at": "2026-11-29T12:50:42.433678+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\coronal-optic-otic-vesicles-preview\\front-view-assumed.png",
+      "bytes": 365551,
+      "sha256": "b74c0263b5f8e005f3ef7c4ad19cd64878ce121cd4106568675a3b110b4830e9",
+      "claimed": "b74c0263b5f8e005f3ef7c4ad19cd64878ce121cd4106568675a3b110b4830e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs14-open-lens-pit-preview\\side-view-assumed.png",
+      "bytes": 107206,
+      "sha256": "561bd0497169457768ada520822149063e1d125eda8b7ad8c58d5d682d0b950a",
+      "claimed": "561bd0497169457768ada520822149063e1d125eda8b7ad8c58d5d682d0b950a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs14-preview\\three-quarter-view-assumed.png",
+      "bytes": 392718,
+      "sha256": "513eddd34e560ff656ab352d01b8c16fb0d400749cb18804fcb12046881101c6",
+      "claimed": "513eddd34e560ff656ab352d01b8c16fb0d400749cb18804fcb12046881101c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs15-lens-vesicle-dissection-preview\\front-view-assumed.png",
+      "bytes": 103106,
+      "sha256": "4542de1ce6039286e805d1edc02177cac102c2246117a0684482656a27276962",
+      "claimed": "4542de1ce6039286e805d1edc02177cac102c2246117a0684482656a27276962"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs15-preview\\three-quarter-view-assumed.png",
+      "bytes": 403591,
+      "sha256": "14ade5b6b231d7657bd344c30b8e0aa1e666e1ada2018acf271e4332d73f54a2",
+      "claimed": "14ade5b6b231d7657bd344c30b8e0aa1e666e1ada2018acf271e4332d73f54a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs16-preview\\three-quarter-view-assumed.png",
+      "bytes": 426723,
+      "sha256": "eea6976f516e16afcebe927d532ca1adb3d30aea50fcce05832cc345b07fb33c",
+      "claimed": "eea6976f516e16afcebe927d532ca1adb3d30aea50fcce05832cc345b07fb33c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs17-preview\\three-quarter-view-assumed.png",
+      "bytes": 447178,
+      "sha256": "2a225bb1a9bea3b89b4a195c4c5ceb3ffa1de9b7c929458ad26fc9b4063f6c1b",
+      "claimed": "2a225bb1a9bea3b89b4a195c4c5ceb3ffa1de9b7c929458ad26fc9b4063f6c1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs18-lens-fiber-stage-preview\\three-quarter-view-assumed.png",
+      "bytes": 97058,
+      "sha256": "7699e705ce065c53fd546300db95e111a0d3c5d4e653dca97762d7eff7a56b53",
+      "claimed": "7699e705ce065c53fd546300db95e111a0d3c5d4e653dca97762d7eff7a56b53"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\cs18-preview\\three-quarter-view-assumed.png",
+      "bytes": 442827,
+      "sha256": "43f395c9c9f1bc7ca625c00914361a24f0bb1669ddbf4bac450ec6b2f9028d30",
+      "claimed": "43f395c9c9f1bc7ca625c00914361a24f0bb1669ddbf4bac450ec6b2f9028d30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\foregut-and-pouches-preview\\front-view-assumed.png",
+      "bytes": 164103,
+      "sha256": "6fc25b22ed139d8ffb1a7f4d187ced62de1e5f20c4f80c4dac28b75d95c64dc3",
+      "claimed": "6fc25b22ed139d8ffb1a7f4d187ced62de1e5f20c4f80c4dac28b75d95c64dc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\midsagittal-pharyngeal-foregut-preview\\side-view-assumed.png",
+      "bytes": 328004,
+      "sha256": "43a6b0062fcb0a75392c6aa9a5c3df56eb4bb53f35dc393ddf9ece7702c49cda",
+      "claimed": "43a6b0062fcb0a75392c6aa9a5c3df56eb4bb53f35dc393ddf9ece7702c49cda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\optic-cup-sectional-preview\\front-view-assumed.png",
+      "bytes": 149725,
+      "sha256": "b49a292381f4614f0bef5d93039447621e6d648f52a00193e10599264cb3450b",
+      "claimed": "b49a292381f4614f0bef5d93039447621e6d648f52a00193e10599264cb3450b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\paired-mesonephric-ridges-preview\\front-view-assumed.png",
+      "bytes": 118524,
+      "sha256": "cbcb6bca1e8a4695a2ace063906a1040a8d4aa9efd4baa240945be10273d0ac7",
+      "claimed": "cbcb6bca1e8a4695a2ace063906a1040a8d4aa9efd4baa240945be10273d0ac7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\registered-optic-lens-and-otic-context-preview\\three-quarter-view-assumed.png",
+      "bytes": 206676,
+      "sha256": "3cfdfdb6ea70dd166220c93c4c9f5591a840a34f15272f0a5c0134ff05d922bf",
+      "claimed": "3cfdfdb6ea70dd166220c93c4c9f5591a840a34f15272f0a5c0134ff05d922bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\source.vibe",
+      "bytes": 966312,
+      "sha256": "7d931dc3c74b2409635788dddbb18414493e38818a596bc137c2ff66f8a77457",
+      "claimed": "7d931dc3c74b2409635788dddbb18414493e38818a596bc137c2ff66f8a77457"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\cs14-upper-right-preview\\front-view-assumed.png",
+      "bytes": 89902,
+      "sha256": "027faae7066fac6d65e3fa71f3c4b341032ad251aa44287f538130fde8516430",
+      "claimed": "027faae7066fac6d65e3fa71f3c4b341032ad251aa44287f538130fde8516430"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\cs15-upper-right-preview\\front-view-assumed.png",
+      "bytes": 91436,
+      "sha256": "d2872bae9706d13cb73f78ac0b5a31b19990bc4b4b9e48bc3ad632a94ecb7477",
+      "claimed": "d2872bae9706d13cb73f78ac0b5a31b19990bc4b4b9e48bc3ad632a94ecb7477"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\cs17-upper-right-preview\\front-view-assumed.png",
+      "bytes": 100381,
+      "sha256": "afb1af865393073cb9d2056947c8b0b7a68bf2103c04bf78040664ef19b9025d",
+      "claimed": "afb1af865393073cb9d2056947c8b0b7a68bf2103c04bf78040664ef19b9025d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\cs18-lower-right-preview\\front-view-assumed.png",
+      "bytes": 104672,
+      "sha256": "51b3fb5564af6e9309d27aeb6bbf4ad53e1d8df0ed2de574f6d2b6cf112fc65f",
+      "claimed": "51b3fb5564af6e9309d27aeb6bbf4ad53e1d8df0ed2de574f6d2b6cf112fc65f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\cs18-upper-right-preview\\front-view-assumed.png",
+      "bytes": 106842,
+      "sha256": "bc6d0b6d9eb4ed7c0714964088ab6157b494649066e1251357d65c87a6cfd181",
+      "claimed": "bc6d0b6d9eb4ed7c0714964088ab6157b494649066e1251357d65c87a6cfd181"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\source.vibe",
+      "bytes": 269193,
+      "sha256": "6e01da0f943bf0c12f247ae0c3b4bbfc1aceeccf5c4a2152b1aea88724ec71db",
+      "claimed": "6e01da0f943bf0c12f247ae0c3b4bbfc1aceeccf5c4a2152b1aea88724ec71db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0\\source.vibe",
+      "bytes": 348454,
+      "sha256": "536500f1e24a14fbd4f56caf83ebcebc0c75c67c53f8fbcdf294a243933e8917",
+      "claimed": "536500f1e24a14fbd4f56caf83ebcebc0c75c67c53f8fbcdf294a243933e8917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1-head\\source.vibe",
+      "bytes": 67017,
+      "sha256": "056412d2d351f2472323549899d71f0fb703e46cf739a118492fab58f6ef4e8e",
+      "claimed": "056412d2d351f2472323549899d71f0fb703e46cf739a118492fab58f6ef4e8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-2\\source.vibe",
+      "bytes": 87502,
+      "sha256": "d2b7a5041d608b9011d05c7b4951a0a2fc91873e17d4173477360d693a90cab8",
+      "claimed": "d2b7a5041d608b9011d05c7b4951a0a2fc91873e17d4173477360d693a90cab8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3-trunk-tight\\source.vibe",
+      "bytes": 30155,
+      "sha256": "ead169ac88acf4ab505d1087b04e0166759fe19e11b6699e08c4a71fdf9a06f7",
+      "claimed": "ead169ac88acf4ab505d1087b04e0166759fe19e11b6699e08c4a71fdf9a06f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\export\\optic_slit.10d",
+      "bytes": 60352,
+      "sha256": "142a76a9dffccf15265f306ad86b54f8783ddc2f2384cc38c79d3fce1a647387",
+      "claimed": "142a76a9dffccf15265f306ad86b54f8783ddc2f2384cc38c79d3fce1a647387"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\export\\wall_mesh.10d",
+      "bytes": 221248,
+      "sha256": "6c09d50f475da50caa4fa6a3f5362e41efd64570c0c28f99298a5921405d56fd",
+      "claimed": "6c09d50f475da50caa4fa6a3f5362e41efd64570c0c28f99298a5921405d56fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\geometry-gate.json",
+      "bytes": 10961,
+      "sha256": "0a784546e656c2c8151e0f01bd535207b6c34da27b0c75c20bc8a034a1450412",
+      "claimed": "0a784546e656c2c8151e0f01bd535207b6c34da27b0c75c20bc8a034a1450412"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\source.vibe",
+      "bytes": 341059,
+      "sha256": "465ef1e40456269e2bec12396aa636e15f84d8f6184ac5abbfdebb995973b7cf",
+      "claimed": "465ef1e40456269e2bec12396aa636e15f84d8f6184ac5abbfdebb995973b7cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\author.py",
+      "bytes": 85704,
+      "sha256": "848f04db48d510e1b758bb066f336341a49ab1932d2631517bd888f54ef0b210",
+      "claimed": "848f04db48d510e1b758bb066f336341a49ab1932d2631517bd888f54ef0b210"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\authorship.n3",
+      "bytes": 1089,
+      "sha256": "74c8e533f7fa2849da00d1c196b9887bc178500cbcc13b57539191ba842124aa",
+      "claimed": "74c8e533f7fa2849da00d1c196b9887bc178500cbcc13b57539191ba842124aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\cavity-iri-gate.json",
+      "bytes": 14784,
+      "sha256": "5c6830d24eea0c686e8091e1c11eff47ea9b60b7be14f0430600095f48de1082",
+      "claimed": "5c6830d24eea0c686e8091e1c11eff47ea9b60b7be14f0430600095f48de1082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\developmental-series.json",
+      "bytes": 4230,
+      "sha256": "7f8ab7fbcb3e451a5ce07bff7220572d50571a33ce7c0c214ddc147043f1cdcf",
+      "claimed": "7f8ab7fbcb3e451a5ce07bff7220572d50571a33ce7c0c214ddc147043f1cdcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\element.n3",
+      "bytes": 7174,
+      "sha256": "bc5d7588e15a7a23af772862af0ceb10ac79ffe4c3cf0c2cd3c5c9a1a09a4c5e",
+      "claimed": "bc5d7588e15a7a23af772862af0ceb10ac79ffe4c3cf0c2cd3c5c9a1a09a4c5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\element.q42",
+      "bytes": 10294,
+      "sha256": "2e74fcca9bad72fb4fbf5cd6bb6fc3ddba96597a78aed724de1fc1e6215d9b64",
+      "claimed": "2e74fcca9bad72fb4fbf5cd6bb6fc3ddba96597a78aed724de1fc1e6215d9b64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1421,
+      "sha256": "3796bdc7077248ffc33a6dc794f98afd078407bea558d24ca7990fd31d262999",
+      "claimed": "3796bdc7077248ffc33a6dc794f98afd078407bea558d24ca7990fd31d262999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\element.shex",
+      "bytes": 529,
+      "sha256": "cd15f11171456f218bcc02e29550d2a32fbc821e839737a54485fad4437f094e",
+      "claimed": "cd15f11171456f218bcc02e29550d2a32fbc821e839737a54485fad4437f094e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\controls\\coronal-optic-otic-vesicles.10d",
+      "bytes": 189696,
+      "sha256": "885d6edef78a6657a976a63954185dcac48497eec96d0ea19876a0abf68857e9",
+      "claimed": "885d6edef78a6657a976a63954185dcac48497eec96d0ea19876a0abf68857e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\controls\\midsagittal-pharyngeal-foregut.10d",
+      "bytes": 103232,
+      "sha256": "c3d4589c3a35f872e1038673195f62224679ac1dd62e99ed5a8b21e921541ae5",
+      "claimed": "c3d4589c3a35f872e1038673195f62224679ac1dd62e99ed5a8b21e921541ae5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\brain-vesicle-space.10d",
+      "bytes": 28160,
+      "sha256": "de292e75ce42fa4e9fec67b2d850ef2fa4e51da6fad59504f78d85ed727e1c22",
+      "claimed": "de292e75ce42fa4e9fec67b2d850ef2fa4e51da6fad59504f78d85ed727e1c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\cs14-open-lens-pit.10d",
+      "bytes": 28160,
+      "sha256": "9c2de1c0310ea145fc75a38357b3ae56c068cfbb9a59a1c2a9077341c99d694a",
+      "claimed": "9c2de1c0310ea145fc75a38357b3ae56c068cfbb9a59a1c2a9077341c99d694a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\cs15-closed-lens-vesicle.10d",
+      "bytes": 22400,
+      "sha256": "45f373a4aeda341ab2461cbbd459ae6b6eac7563f74d6955d98e00d7e746c529",
+      "claimed": "45f373a4aeda341ab2461cbbd459ae6b6eac7563f74d6955d98e00d7e746c529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\cs15-lens-vesicle-dissection.10d",
+      "bytes": 15936,
+      "sha256": "7ce5999103767021bffe1ed1ae2ff5433fbeb041d3cf47ec2cbe7ce318959eb1",
+      "claimed": "7ce5999103767021bffe1ed1ae2ff5433fbeb041d3cf47ec2cbe7ce318959eb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\cs18-lens-fiber-stage.10d",
+      "bytes": 14208,
+      "sha256": "cede42bae09c09c1273ae4cbcecb40fe7643d36288d75ba2b83badb2054f0201",
+      "claimed": "cede42bae09c09c1273ae4cbcecb40fe7643d36288d75ba2b83badb2054f0201"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\foregut-and-pouches.10d",
+      "bytes": 24128,
+      "sha256": "6fa7f798f1a1afb126bcb52bb9e8a602f5a9137029a7d7003109b6080429f396",
+      "claimed": "6fa7f798f1a1afb126bcb52bb9e8a602f5a9137029a7d7003109b6080429f396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\optic-cup-sectional.10d",
+      "bytes": 49856,
+      "sha256": "a18a8f2786165c2ce2d0f0945f5cd07d60961f2e6b48ee79bfa048934bef09d3",
+      "claimed": "a18a8f2786165c2ce2d0f0945f5cd07d60961f2e6b48ee79bfa048934bef09d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\optic-cup.10d",
+      "bytes": 80192,
+      "sha256": "f1225bda2230d54e7b862031195694f075e4b91461261bdbcc0e5cbb6e406eff",
+      "claimed": "f1225bda2230d54e7b862031195694f075e4b91461261bdbcc0e5cbb6e406eff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\otic-vesicle.10d",
+      "bytes": 14208,
+      "sha256": "9ef508284929757a80ddd48fa10763ac797fbe153de5655381680be254560ddd",
+      "claimed": "9ef508284929757a80ddd48fa10763ac797fbe153de5655381680be254560ddd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\paired-mesonephric-ridges.10d",
+      "bytes": 26240,
+      "sha256": "3bbd177f12e10911df04d71128624cbcee154a11bea739ec2f27cad96ce12632",
+      "claimed": "3bbd177f12e10911df04d71128624cbcee154a11bea739ec2f27cad96ce12632"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\details\\registered-optic-lens-and-otic-context.10d",
+      "bytes": 101824,
+      "sha256": "cf986c6d705dd0a8ad34232999e2ad7f69b6ccd8cb140f452f626d5457ff7427",
+      "claimed": "cf986c6d705dd0a8ad34232999e2ad7f69b6ccd8cb140f452f626d5457ff7427"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs14-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "d2b3917965df7fa79061a213640f045e467ba149481c63c60b29b9fa75c29efb",
+      "claimed": "d2b3917965df7fa79061a213640f045e467ba149481c63c60b29b9fa75c29efb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs14-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a12a19babea63b9510e7333d4bf2a62ddce144d206426c5612573952e13ac7ed",
+      "claimed": "a12a19babea63b9510e7333d4bf2a62ddce144d206426c5612573952e13ac7ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs15-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "62e66ee9ea0dec96128a29a1c5465bbf1c7bf72f00013c9002724923b28cbc55",
+      "claimed": "62e66ee9ea0dec96128a29a1c5465bbf1c7bf72f00013c9002724923b28cbc55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs15-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "0736098c198c4133902131a24713dd1e3818a7c4d97c166e2bfc8b62fc6526c4",
+      "claimed": "0736098c198c4133902131a24713dd1e3818a7c4d97c166e2bfc8b62fc6526c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs16-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "6f7ccc397da4e316e3cd555cc258fbe1345a330da940964125504f798a23cf48",
+      "claimed": "6f7ccc397da4e316e3cd555cc258fbe1345a330da940964125504f798a23cf48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs16-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "674f27df0e53e1a72357494019d0c8785f0e8d21431ab0704632c0edb7b85805",
+      "claimed": "674f27df0e53e1a72357494019d0c8785f0e8d21431ab0704632c0edb7b85805"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs17-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "f96459c35f335a1c15347fa1b029e4ad8ea32d01485379986ebe701e189d75d2",
+      "claimed": "f96459c35f335a1c15347fa1b029e4ad8ea32d01485379986ebe701e189d75d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs17-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a9ebbe026f9c42144f33ac7d892d16756017a4e65cfd78877d28297fc1494326",
+      "claimed": "a9ebbe026f9c42144f33ac7d892d16756017a4e65cfd78877d28297fc1494326"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs18-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "e8ccdc604a4263485fd41189d67d6c920a78d783d21495e86ebf24a42c70737d",
+      "claimed": "e8ccdc604a4263485fd41189d67d6c920a78d783d21495e86ebf24a42c70737d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\digital-plates\\cs18-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "c0cb182011ab6bb31095bbb1595ad94b35728ffc2d59d61dce9cbbc618c8b04f",
+      "claimed": "c0cb182011ab6bb31095bbb1595ad94b35728ffc2d59d61dce9cbbc618c8b04f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.10d",
+      "bytes": 739008,
+      "sha256": "8a47f9c70cc403690a73befad6a9271e806c8be4672012ecec1786ff4e016fdb",
+      "claimed": "8a47f9c70cc403690a73befad6a9271e806c8be4672012ecec1786ff4e016fdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.sdfb",
+      "bytes": 509248,
+      "sha256": "7cf4a2aeaba0a0c2a407e246b536e1f930fba446fbd9866b0d615ef0c75d1bc2",
+      "claimed": "7cf4a2aeaba0a0c2a407e246b536e1f930fba446fbd9866b0d615ef0c75d1bc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\intraembryonic-truncal-coelom.10d",
+      "bytes": 322688,
+      "sha256": "a3fd5ce1dfdefac4d3a33e149e8f0f658e066d33a8c333b22ff7634020b5bbbd",
+      "claimed": "a3fd5ce1dfdefac4d3a33e149e8f0f658e066d33a8c333b22ff7634020b5bbbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\intraembryonic-truncal-coelom.sdfb",
+      "bytes": 284608,
+      "sha256": "5504bb0f5964d1ad1809b3814a5fda47f835694981c33a38f1441e3865d83f7b",
+      "claimed": "5504bb0f5964d1ad1809b3814a5fda47f835694981c33a38f1441e3865d83f7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\optic-cup-intraretinal-ventricle-lumen.10d",
+      "bytes": 256448,
+      "sha256": "7806d219ae861238ec9c26c2bcc072a91122292b43acd39f556b9e1984b8321b",
+      "claimed": "7806d219ae861238ec9c26c2bcc072a91122292b43acd39f556b9e1984b8321b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\optic-cup-intraretinal-ventricle-lumen.sdfb",
+      "bytes": 175168,
+      "sha256": "06d3d20942db2e459874a18342642d97f546b58ac3cf42377bd1d1d65b4867e4",
+      "claimed": "06d3d20942db2e459874a18342642d97f546b58ac3cf42377bd1d1d65b4867e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\pharyngeal-pouch-foregut-lumen.10d",
+      "bytes": 731584,
+      "sha256": "483cbdbdad7c90a4ddc21dfd69c0e0f24e87e474cf129d806b3be50af7c4bcda",
+      "claimed": "483cbdbdad7c90a4ddc21dfd69c0e0f24e87e474cf129d806b3be50af7c4bcda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\pharyngeal-pouch-foregut-lumen.sdfb",
+      "bytes": 509248,
+      "sha256": "7cf4a2aeaba0a0c2a407e246b536e1f930fba446fbd9866b0d615ef0c75d1bc2",
+      "claimed": "7cf4a2aeaba0a0c2a407e246b536e1f930fba446fbd9866b0d615ef0c75d1bc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\prosencephalic-mesencephalic-vesicle-lumen.10d",
+      "bytes": 292224,
+      "sha256": "e79f4b051ab8eaa5ac727da546f30a4b0fc8b8653d68fa1a6982904667c3b9c7",
+      "claimed": "e79f4b051ab8eaa5ac727da546f30a4b0fc8b8653d68fa1a6982904667c3b9c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\prosencephalic-mesencephalic-vesicle-lumen.sdfb",
+      "bytes": 214336,
+      "sha256": "11c4f5554617245cebde2e854165f03d1b185a055ec098cc71242e3b55e4e121",
+      "claimed": "11c4f5554617245cebde2e854165f03d1b185a055ec098cc71242e3b55e4e121"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\sections\\axial-mesonephric-coelom.json",
+      "bytes": 1282,
+      "sha256": "a273a1f571f2840fc31e20e0fb3a127b25b7696d9dfea96c7cf1d7f73872c0d8",
+      "claimed": "a273a1f571f2840fc31e20e0fb3a127b25b7696d9dfea96c7cf1d7f73872c0d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\sections\\coronal-prosencephalic-mesencephalic.json",
+      "bytes": 1273,
+      "sha256": "5610c2f36215f0a2221256aca4a8755a15e1be4d51b6b64a8b074b14f23ba677",
+      "claimed": "5610c2f36215f0a2221256aca4a8755a15e1be4d51b6b64a8b074b14f23ba677"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\sections\\coronal-unilateral-optic-intraretinal-cleft.json",
+      "bytes": 1269,
+      "sha256": "0178d6130768582d100c2c7b8a8fa7967d1d0f08e9f521e9a2085e0e315c96dc",
+      "claimed": "0178d6130768582d100c2c7b8a8fa7967d1d0f08e9f521e9a2085e0e315c96dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\sections\\oblique-pharyngeal-foregut.json",
+      "bytes": 1307,
+      "sha256": "9da230999458d7b1942c55d95728e99078fc6668eae360f12dcb018f8d0720f4",
+      "claimed": "9da230999458d7b1942c55d95728e99078fc6668eae360f12dcb018f8d0720f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\stages\\cs14.10d",
+      "bytes": 105536,
+      "sha256": "03d51d15d139fbe93acce2cc21ec4be1e729296917912535521a6c1ba3d58da7",
+      "claimed": "03d51d15d139fbe93acce2cc21ec4be1e729296917912535521a6c1ba3d58da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\stages\\cs15.10d",
+      "bytes": 105536,
+      "sha256": "acf30b7cdf098f4c1c9ac2cb1287ee2e5ca3c0f84b7af1859d1a2f9a3ea4dcc0",
+      "claimed": "acf30b7cdf098f4c1c9ac2cb1287ee2e5ca3c0f84b7af1859d1a2f9a3ea4dcc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\stages\\cs16.10d",
+      "bytes": 105536,
+      "sha256": "80017ec6e467b234227af615fafb8073b36b2a8f6fd674258020ce82ccf29dcd",
+      "claimed": "80017ec6e467b234227af615fafb8073b36b2a8f6fd674258020ce82ccf29dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\stages\\cs17.10d",
+      "bytes": 105536,
+      "sha256": "d25cf47a031fa9165257384eced13e5598ee68de47bda8419ff7d6e04019a58f",
+      "claimed": "d25cf47a031fa9165257384eced13e5598ee68de47bda8419ff7d6e04019a58f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\stages\\cs18.10d",
+      "bytes": 105536,
+      "sha256": "e50e33af1443a38007cf195f6a56694d5ae32e00cf8d03536e99fa98847b8592",
+      "claimed": "e50e33af1443a38007cf195f6a56694d5ae32e00cf8d03536e99fa98847b8592"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\field-topology.json",
+      "bytes": 5156,
+      "sha256": "3062189fc2d2f303d5695fd4bd615d943148389ced893f2f32df1d6551bcac4b",
+      "claimed": "3062189fc2d2f303d5695fd4bd615d943148389ced893f2f32df1d6551bcac4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\hmc-member-evidence.json",
+      "bytes": 7424,
+      "sha256": "25fcd4afd02029f8360fa7bbe24f366c9546f74b766bbb1909d5cddcf70aaed9",
+      "claimed": "25fcd4afd02029f8360fa7bbe24f366c9546f74b766bbb1909d5cddcf70aaed9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.hmc",
+      "bytes": 17153268,
+      "sha256": "cf7b3525a7713f474d9d9b5b42d1b27c99464d44c3b7b43bb46576f1b9556e05",
+      "claimed": "cf7b3525a7713f474d9d9b5b42d1b27c99464d44c3b7b43bb46576f1b9556e05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.q42",
+      "bytes": 10294,
+      "sha256": "433582086e808c987b4437c8f340371c1087c54249ab1bcd43022a502a550528",
+      "claimed": "433582086e808c987b4437c8f340371c1087c54249ab1bcd43022a502a550528"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 4610,
+      "sha256": "c36006158fc369c72d1fa8684a7a7bfdde1dfe34488849f2fd1c3652b1476211",
+      "claimed": "c36006158fc369c72d1fa8684a7a7bfdde1dfe34488849f2fd1c3652b1476211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\model-validation.json",
+      "bytes": 7659,
+      "sha256": "073c46755b4d2527406071898f716b810079c4a0d63534868d513f3934b59a3b",
+      "claimed": "073c46755b4d2527406071898f716b810079c4a0d63534868d513f3934b59a3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\parameter-ledger.json",
+      "bytes": 5106,
+      "sha256": "78ba0f971da3bcd64934b799652b630561ef7c91da570e28246f6a4967943f1c",
+      "claimed": "78ba0f971da3bcd64934b799652b630561ef7c91da570e28246f6a4967943f1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 855,
+      "sha256": "011b8e5a62c7c50985db5390ab5a5b8709a417c852222fc6172604e2d75bcac7",
+      "claimed": "011b8e5a62c7c50985db5390ab5a5b8709a417c852222fc6172604e2d75bcac7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 422106,
+      "sha256": "abfb6e4a4886f9fbc51bbf3ffcc1fcb8066618242bd96ad855db4f6792db459a",
+      "claimed": "abfb6e4a4886f9fbc51bbf3ffcc1fcb8066618242bd96ad855db4f6792db459a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 4003,
+      "sha256": "66987ac2fedfeac6671db8e8a86b3836e7755f51c1cab27da869ab0075da7d5e",
+      "claimed": "66987ac2fedfeac6671db8e8a86b3836e7755f51c1cab27da869ab0075da7d5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 371677,
+      "sha256": "3419eddc221a04eedaef4fff15c672464536fee60f69fd43944ea802bd4cda97",
+      "claimed": "3419eddc221a04eedaef4fff15c672464536fee60f69fd43944ea802bd4cda97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 444884,
+      "sha256": "41ea4a7214bd843cc1e09fc7b001e66a0850c71a2b82b8369f45bd8b2c39fe0e",
+      "claimed": "41ea4a7214bd843cc1e09fc7b001e66a0850c71a2b82b8369f45bd8b2c39fe0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\producer-visual-review.json",
+      "bytes": 14586,
+      "sha256": "1bdb01c3b7683b357d1afb5437e482c254947119ce5e75929251109aedc85aef",
+      "claimed": "1bdb01c3b7683b357d1afb5437e482c254947119ce5e75929251109aedc85aef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\repack.vibe",
+      "bytes": 4974,
+      "sha256": "b95ed299ae1e245878d3dc702978c47cb686515660180b9de57007db48a5f300",
+      "claimed": "b95ed299ae1e245878d3dc702978c47cb686515660180b9de57007db48a5f300"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 1089,
+      "sha256": "74c8e533f7fa2849da00d1c196b9887bc178500cbcc13b57539191ba842124aa",
+      "claimed": "74c8e533f7fa2849da00d1c196b9887bc178500cbcc13b57539191ba842124aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\same-frame-optic-registration.json",
+      "bytes": 6772,
+      "sha256": "bbb5b0594cc1f0bdd12a99cee653e05046b667cbd0192dd28d89b68deb8ed55d",
+      "claimed": "bbb5b0594cc1f0bdd12a99cee653e05046b667cbd0192dd28d89b68deb8ed55d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\semantic-parity.json",
+      "bytes": 217326,
+      "sha256": "0295d7b04b552328ca902f1bb1d1657dfbd92122499124be5aad3e66dbcdbc55",
+      "claimed": "0295d7b04b552328ca902f1bb1d1657dfbd92122499124be5aad3e66dbcdbc55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\source-register.json",
+      "bytes": 5226,
+      "sha256": "796b8cbf891958488964d9a59bf86178ca6a1944ea8f18d9e2ed17f19add536d",
+      "claimed": "796b8cbf891958488964d9a59bf86178ca6a1944ea8f18d9e2ed17f19add536d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\source.vibe",
+      "bytes": 348454,
+      "sha256": "536500f1e24a14fbd4f56caf83ebcebc0c75c67c53f8fbcdf294a243933e8917",
+      "claimed": "536500f1e24a14fbd4f56caf83ebcebc0c75c67c53f8fbcdf294a243933e8917"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\species.md",
+      "bytes": 1956,
+      "sha256": "88740d6d581ccf63cf8fefe11d55de7238d4500bf12d74dc0c78c0bb13521e5f",
+      "claimed": "88740d6d581ccf63cf8fefe11d55de7238d4500bf12d74dc0c78c0bb13521e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.hmc",
+      "bytes": 17153268,
+      "sha256": "cf7b3525a7713f474d9d9b5b42d1b27c99464d44c3b7b43bb46576f1b9556e05",
+      "claimed": "cf7b3525a7713f474d9d9b5b42d1b27c99464d44c3b7b43bb46576f1b9556e05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\verify-native.json",
+      "bytes": 13761,
+      "sha256": "941b32912232fd75d0d5a3911eba086e7f2e9e30d7e15f2b1561f47313dad0d2",
+      "claimed": "941b32912232fd75d0d5a3911eba086e7f2e9e30d7e15f2b1561f47313dad0d2"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\source-leaf.hmc",
+      "bytes": 2259290,
+      "sha256": "87dfdc2a3802f052d70ced4cf1925613407163bf9b9d465cd61f11d24c5df2a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\source-leaf.hmc",
+      "bytes": 704652,
+      "sha256": "95a82dfa8c45fc4cfff3e686aa43dc24ed5d1733172293cf6fe35770838b0282"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\source-leaf.hmc",
+      "bytes": 704651,
+      "sha256": "a7bd0bad51a5fba3c3fe48a6044530afdbadd77c8f21ad45c37c40d008423ea5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0\\source-leaf.hmc",
+      "bytes": 2870491,
+      "sha256": "dd5b2dbe6c7ffebe856094cc49748ca8b23d6e43c36e4bf7e8c5496263788a01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0-cold\\source-leaf.hmc",
+      "bytes": 2202844,
+      "sha256": "a700849d18319862742cd5aabb176d85556ac30313ab1e9df478cef443c9b4a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1\\source-leaf.hmc",
+      "bytes": 1050629,
+      "sha256": "ebcdafd6e340ee2558d7323f0508756c49c50779b6d794fb9171c7da660160a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1-head\\source-leaf.hmc",
+      "bytes": 600069,
+      "sha256": "1d0ef35cbff5c3da6e4acf82b22bff9cfbc23cc4ff019b2bcae20413f8386092"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-2\\source-leaf.hmc",
+      "bytes": 538626,
+      "sha256": "be1bcf729dd1679e18ab747eb4a71a2c56034b84f14e3bd759c5647fcfb2440c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3\\source-leaf.hmc",
+      "bytes": 1050596,
+      "sha256": "66b4fab38581724fa341527e08c311f9b4913d21f36c8c1e54ba77bccc3953fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3-trunk\\source-leaf.hmc",
+      "bytes": 772060,
+      "sha256": "83082207938ddc6b6842512a13b68f6f74bd229522f12b877f73c257ac596749"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3-trunk-tight\\source-leaf.hmc",
+      "bytes": 661473,
+      "sha256": "d89f4b8607098f471166ca421a500d0ed704d9fcdb65b1700b80910dcd9241d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\source-leaf.hmc",
+      "bytes": 832339,
+      "sha256": "0a75ea49b285eb01cd0cddca84692f4440b1bdbae05122c0e72b7010d9b5f7bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\source-leaf.hmc",
+      "bytes": 828249,
+      "sha256": "ec006476c05f8be2e0136c4ca37af005730ca52fd048210cd9b5b42bb26d93f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\source-leaf.hmc",
+      "bytes": 836436,
+      "sha256": "eadabebb23189fd13dc49776c8fef4493f5ce2f63810a5ee91d69096545262a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\source-leaf.hmc",
+      "bytes": 668501,
+      "sha256": "462643b24a256a32df8db75c53f8521de7dbcb848a6d08182b1d1159798dd94c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.10d",
+      "bytes": 739008,
+      "sha256": "8a47f9c70cc403690a73befad6a9271e806c8be4672012ecec1786ff4e016fdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\intraembryonic-truncal-coelom.10d",
+      "bytes": 322688,
+      "sha256": "a3fd5ce1dfdefac4d3a33e149e8f0f658e066d33a8c333b22ff7634020b5bbbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\optic-cup-intraretinal-ventricle-lumen.10d",
+      "bytes": 256448,
+      "sha256": "7806d219ae861238ec9c26c2bcc072a91122292b43acd39f556b9e1984b8321b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\pharyngeal-pouch-foregut-lumen.10d",
+      "bytes": 731584,
+      "sha256": "483cbdbdad7c90a4ddc21dfd69c0e0f24e87e474cf129d806b3be50af7c4bcda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\prosencephalic-mesencephalic-vesicle-lumen.10d",
+      "bytes": 292224,
+      "sha256": "e79f4b051ab8eaa5ac727da546f30a4b0fc8b8653d68fa1a6982904667c3b9c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\controls\\coronal-optic-otic-vesicles.10d",
+      "bytes": 189696,
+      "sha256": "885d6edef78a6657a976a63954185dcac48497eec96d0ea19876a0abf68857e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\controls\\midsagittal-pharyngeal-foregut.10d",
+      "bytes": 103232,
+      "sha256": "c3d4589c3a35f872e1038673195f62224679ac1dd62e99ed5a8b21e921541ae5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\brain-vesicle-space.10d",
+      "bytes": 28160,
+      "sha256": "de292e75ce42fa4e9fec67b2d850ef2fa4e51da6fad59504f78d85ed727e1c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\cs14-open-lens-pit.10d",
+      "bytes": 28160,
+      "sha256": "9c2de1c0310ea145fc75a38357b3ae56c068cfbb9a59a1c2a9077341c99d694a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\cs15-closed-lens-vesicle.10d",
+      "bytes": 22400,
+      "sha256": "45f373a4aeda341ab2461cbbd459ae6b6eac7563f74d6955d98e00d7e746c529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\cs15-lens-vesicle-dissection.10d",
+      "bytes": 15936,
+      "sha256": "7ce5999103767021bffe1ed1ae2ff5433fbeb041d3cf47ec2cbe7ce318959eb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\cs18-lens-fiber-stage.10d",
+      "bytes": 14208,
+      "sha256": "cede42bae09c09c1273ae4cbcecb40fe7643d36288d75ba2b83badb2054f0201"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\foregut-and-pouches.10d",
+      "bytes": 24128,
+      "sha256": "6fa7f798f1a1afb126bcb52bb9e8a602f5a9137029a7d7003109b6080429f396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\optic-cup-sectional.10d",
+      "bytes": 49856,
+      "sha256": "a18a8f2786165c2ce2d0f0945f5cd07d60961f2e6b48ee79bfa048934bef09d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\optic-cup.10d",
+      "bytes": 80192,
+      "sha256": "f1225bda2230d54e7b862031195694f075e4b91461261bdbcc0e5cbb6e406eff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\otic-vesicle.10d",
+      "bytes": 14208,
+      "sha256": "9ef508284929757a80ddd48fa10763ac797fbe153de5655381680be254560ddd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\paired-mesonephric-ridges.10d",
+      "bytes": 26240,
+      "sha256": "3bbd177f12e10911df04d71128624cbcee154a11bea739ec2f27cad96ce12632"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\details\\registered-optic-lens-and-otic-context.10d",
+      "bytes": 101824,
+      "sha256": "cf986c6d705dd0a8ad34232999e2ad7f69b6ccd8cb140f452f626d5457ff7427"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs14-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "d2b3917965df7fa79061a213640f045e467ba149481c63c60b29b9fa75c29efb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs14-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a12a19babea63b9510e7333d4bf2a62ddce144d206426c5612573952e13ac7ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs15-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "62e66ee9ea0dec96128a29a1c5465bbf1c7bf72f00013c9002724923b28cbc55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs15-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "0736098c198c4133902131a24713dd1e3818a7c4d97c166e2bfc8b62fc6526c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs16-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "6f7ccc397da4e316e3cd555cc258fbe1345a330da940964125504f798a23cf48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs16-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "674f27df0e53e1a72357494019d0c8785f0e8d21431ab0704632c0edb7b85805"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs17-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "f96459c35f335a1c15347fa1b029e4ad8ea32d01485379986ebe701e189d75d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs17-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a9ebbe026f9c42144f33ac7d892d16756017a4e65cfd78877d28297fc1494326"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs18-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "e8ccdc604a4263485fd41189d67d6c920a78d783d21495e86ebf24a42c70737d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\digital-plates\\cs18-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "c0cb182011ab6bb31095bbb1595ad94b35728ffc2d59d61dce9cbbc618c8b04f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\stages\\cs14.10d",
+      "bytes": 105536,
+      "sha256": "03d51d15d139fbe93acce2cc21ec4be1e729296917912535521a6c1ba3d58da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\stages\\cs15.10d",
+      "bytes": 105536,
+      "sha256": "acf30b7cdf098f4c1c9ac2cb1287ee2e5ca3c0f84b7af1859d1a2f9a3ea4dcc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\stages\\cs16.10d",
+      "bytes": 105536,
+      "sha256": "80017ec6e467b234227af615fafb8073b36b2a8f6fd674258020ce82ccf29dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\stages\\cs17.10d",
+      "bytes": 105536,
+      "sha256": "d25cf47a031fa9165257384eced13e5598ee68de47bda8419ff7d6e04019a58f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\stages\\cs18.10d",
+      "bytes": 105536,
+      "sha256": "e50e33af1443a38007cf195f6a56694d5ae32e00cf8d03536e99fa98847b8592"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\export\\brain.10d",
+      "bytes": 28096,
+      "sha256": "7be9ada800c076feadb976f2c3711cf154531b0f7ebd16d62d7e323efa0677e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\export\\coelom.10d",
+      "bytes": 22080,
+      "sha256": "6cb25559cc6004b5721efff951a67649b73b59cd9400205022cd719252a74c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\export\\embryo.10d",
+      "bytes": 105472,
+      "sha256": "cd00ef2f0a6bb84d803654f007f1eea5a2a778c2275f6a4579ffea305084254d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\geometry\\export\\foregut.10d",
+      "bytes": 24064,
+      "sha256": "72bf63ec9757f0193136ee2ff8edbbdae96b30ca8d705e6965de13e23243a70b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3-trunk-tight\\export\\intraembryonic-truncal-coelom.10d",
+      "bytes": 322688,
+      "sha256": "a3fd5ce1dfdefac4d3a33e149e8f0f658e066d33a8c333b22ff7634020b5bbbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3-trunk\\export\\intraembryonic-truncal-coelom.10d",
+      "bytes": 377664,
+      "sha256": "8b0634959d630ea672ccdc56254b5e7d90097065516f9cd14f58ecd0124bb3fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-3\\export\\intraembryonic-truncal-coelom.10d",
+      "bytes": 455104,
+      "sha256": "e79cfc3945ef114e584c39b48d9ac8cc937cc99d58767b54d8734453c9ad02db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-2\\export\\optic-cup-intraretinal-ventricle-lumen.10d",
+      "bytes": 256448,
+      "sha256": "7806d219ae861238ec9c26c2bcc072a91122292b43acd39f556b9e1984b8321b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1-head\\export\\prosencephalic-mesencephalic-vesicle-lumen.10d",
+      "bytes": 292224,
+      "sha256": "e79f4b051ab8eaa5ac727da546f30a4b0fc8b8653d68fa1a6982904667c3b9c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1\\export\\prosencephalic-mesencephalic-vesicle-lumen.10d",
+      "bytes": 455104,
+      "sha256": "838e4979ff29b81869d7645c8d42b5f288ee86ab1287a6d28cc552cfd764e100"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0-cold\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.10d",
+      "bytes": 573120,
+      "sha256": "6eae33853557e63864c07938d49fc81fd948a17d622fd808d6ffc3496d53b8e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0-cold\\export\\pharyngeal-pouch-foregut-lumen.10d",
+      "bytes": 565696,
+      "sha256": "8ad14aa875e1bc6dafdaa3086a89f2bae3c69e1bd6e53f363e8a414558b06b7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.10d",
+      "bytes": 739008,
+      "sha256": "8a47f9c70cc403690a73befad6a9271e806c8be4672012ecec1786ff4e016fdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-0\\export\\pharyngeal-pouch-foregut-lumen.10d",
+      "bytes": 731584,
+      "sha256": "483cbdbdad7c90a4ddc21dfd69c0e0f24e87e474cf129d806b3be50af7c4bcda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs14-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "d2b3917965df7fa79061a213640f045e467ba149481c63c60b29b9fa75c29efb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs14-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a12a19babea63b9510e7333d4bf2a62ddce144d206426c5612573952e13ac7ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs15-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "62e66ee9ea0dec96128a29a1c5465bbf1c7bf72f00013c9002724923b28cbc55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs15-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "0736098c198c4133902131a24713dd1e3818a7c4d97c166e2bfc8b62fc6526c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs16-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "6f7ccc397da4e316e3cd555cc258fbe1345a330da940964125504f798a23cf48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs16-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "10c21e9eeb1194464e1804ed3fd63d245d9f9c53f150a1643b95fd724a065d44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs17-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "f96459c35f335a1c15347fa1b029e4ad8ea32d01485379986ebe701e189d75d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs17-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "5fe0b2cd074b0556e9efcb2441153b5a7e190e6402e531a2f3976ca6c5605b4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs18-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "39c988e9596546c33f942cba8f1a36bdec870a61b424fd1ac164824f89defeef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates-b\\export\\digital-plates\\cs18-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "d9cc2522f9472692b601d3635bcc2fb921af1ba1d5683d77b7570ae984b454af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs14-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "d2b3917965df7fa79061a213640f045e467ba149481c63c60b29b9fa75c29efb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs14-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a12a19babea63b9510e7333d4bf2a62ddce144d206426c5612573952e13ac7ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs15-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "62e66ee9ea0dec96128a29a1c5465bbf1c7bf72f00013c9002724923b28cbc55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs15-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "0736098c198c4133902131a24713dd1e3818a7c4d97c166e2bfc8b62fc6526c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs16-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "6f7ccc397da4e316e3cd555cc258fbe1345a330da940964125504f798a23cf48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs16-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "674f27df0e53e1a72357494019d0c8785f0e8d21431ab0704632c0edb7b85805"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs17-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "f96459c35f335a1c15347fa1b029e4ad8ea32d01485379986ebe701e189d75d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs17-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "a9ebbe026f9c42144f33ac7d892d16756017a4e65cfd78877d28297fc1494326"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs18-lower-right.10d",
+      "bytes": 40256,
+      "sha256": "e8ccdc604a4263485fd41189d67d6c920a78d783d21495e86ebf24a42c70737d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\digital-plates\\export\\digital-plates\\cs18-upper-right.10d",
+      "bytes": 40256,
+      "sha256": "c0cb182011ab6bb31095bbb1595ad94b35728ffc2d59d61dce9cbbc618c8b04f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\controls\\coronal-optic-otic-vesicles.10d",
+      "bytes": 189696,
+      "sha256": "885d6edef78a6657a976a63954185dcac48497eec96d0ea19876a0abf68857e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\controls\\midsagittal-pharyngeal-foregut.10d",
+      "bytes": 103232,
+      "sha256": "c3d4589c3a35f872e1038673195f62224679ac1dd62e99ed5a8b21e921541ae5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\brain-vesicle-space.10d",
+      "bytes": 28160,
+      "sha256": "de292e75ce42fa4e9fec67b2d850ef2fa4e51da6fad59504f78d85ed727e1c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\cs14-open-lens-pit.10d",
+      "bytes": 28160,
+      "sha256": "9c2de1c0310ea145fc75a38357b3ae56c068cfbb9a59a1c2a9077341c99d694a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\cs15-closed-lens-vesicle.10d",
+      "bytes": 22400,
+      "sha256": "45f373a4aeda341ab2461cbbd459ae6b6eac7563f74d6955d98e00d7e746c529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\cs15-lens-vesicle-dissection.10d",
+      "bytes": 15936,
+      "sha256": "7ce5999103767021bffe1ed1ae2ff5433fbeb041d3cf47ec2cbe7ce318959eb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\cs18-lens-fiber-stage.10d",
+      "bytes": 14208,
+      "sha256": "cede42bae09c09c1273ae4cbcecb40fe7643d36288d75ba2b83badb2054f0201"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\foregut-and-pouches.10d",
+      "bytes": 24128,
+      "sha256": "6fa7f798f1a1afb126bcb52bb9e8a602f5a9137029a7d7003109b6080429f396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\optic-cup-sectional.10d",
+      "bytes": 49856,
+      "sha256": "a18a8f2786165c2ce2d0f0945f5cd07d60961f2e6b48ee79bfa048934bef09d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\optic-cup.10d",
+      "bytes": 80192,
+      "sha256": "f1225bda2230d54e7b862031195694f075e4b91461261bdbcc0e5cbb6e406eff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\otic-vesicle.10d",
+      "bytes": 14208,
+      "sha256": "9ef508284929757a80ddd48fa10763ac797fbe153de5655381680be254560ddd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\paired-mesonephric-ridges.10d",
+      "bytes": 26240,
+      "sha256": "3bbd177f12e10911df04d71128624cbcee154a11bea739ec2f27cad96ce12632"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\details\\registered-optic-lens-and-otic-context.10d",
+      "bytes": 101824,
+      "sha256": "cf986c6d705dd0a8ad34232999e2ad7f69b6ccd8cb140f452f626d5457ff7427"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\stages\\cs14.10d",
+      "bytes": 105536,
+      "sha256": "03d51d15d139fbe93acce2cc21ec4be1e729296917912535521a6c1ba3d58da7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\stages\\cs15.10d",
+      "bytes": 105536,
+      "sha256": "acf30b7cdf098f4c1c9ac2cb1287ee2e5ca3c0f84b7af1859d1a2f9a3ea4dcc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\stages\\cs16.10d",
+      "bytes": 105536,
+      "sha256": "80017ec6e467b234227af615fafb8073b36b2a8f6fd674258020ce82ccf29dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\stages\\cs17.10d",
+      "bytes": 105536,
+      "sha256": "d25cf47a031fa9165257384eced13e5598ee68de47bda8419ff7d6e04019a58f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\details\\export\\stages\\cs18.10d",
+      "bytes": 105536,
+      "sha256": "e50e33af1443a38007cf195f6a56694d5ae32e00cf8d03536e99fa98847b8592"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\export\\brain.10d",
+      "bytes": 28096,
+      "sha256": "7be9ada800c076feadb976f2c3711cf154531b0f7ebd16d62d7e323efa0677e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\export\\coelom.10d",
+      "bytes": 22080,
+      "sha256": "6cb25559cc6004b5721efff951a67649b73b59cd9400205022cd719252a74c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\export\\embryo.10d",
+      "bytes": 105728,
+      "sha256": "7faf8b2c1497777e79c5750c55b1b4b882399d4459b22660ce8b667fb6868b40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\export\\foregut.10d",
+      "bytes": 24064,
+      "sha256": "72bf63ec9757f0193136ee2ff8edbbdae96b30ca8d705e6965de13e23243a70b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\export\\optic_slit.10d",
+      "bytes": 60352,
+      "sha256": "40b0dcc6943f8f46dbed72f23840fe7f9ca2c3fd0b3048d6d0569829eb4696d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\c\\geometry\\export\\wall_mesh.10d",
+      "bytes": 220416,
+      "sha256": "14ccde97b6e1d4de77cfda5c23b15d2a6f83707a2310d383123910403834da4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\export\\brain.10d",
+      "bytes": 28096,
+      "sha256": "7be9ada800c076feadb976f2c3711cf154531b0f7ebd16d62d7e323efa0677e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\export\\coelom.10d",
+      "bytes": 22080,
+      "sha256": "fdfbf206da95713deb995be6f55b4554afc98c314496948f03edad99cd51d6b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\export\\embryo.10d",
+      "bytes": 107072,
+      "sha256": "fe5a4084c1692be6be3dcad9f4568f3c7b6236519e62f6a31273e3a11b5d83d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\export\\foregut.10d",
+      "bytes": 24064,
+      "sha256": "74ffc350e67411a3a52108518ac8154052821bb4368718bbcc100c0c2e63a57d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\export\\optic_slit.10d",
+      "bytes": 60352,
+      "sha256": "40b0dcc6943f8f46dbed72f23840fe7f9ca2c3fd0b3048d6d0569829eb4696d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\b\\geometry\\export\\wall_mesh.10d",
+      "bytes": 221696,
+      "sha256": "574667719c5b145c2324f73d21e8d9aae88ea7d63588ab852177d30d9a57d389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\export\\brain.10d",
+      "bytes": 28096,
+      "sha256": "7be9ada800c076feadb976f2c3711cf154531b0f7ebd16d62d7e323efa0677e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\export\\coelom.10d",
+      "bytes": 22080,
+      "sha256": "f13d665ec9a7b7a3677d903ec7e674f0c592ab0f165e35903ff7653412a1cb5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\export\\embryo.10d",
+      "bytes": 107072,
+      "sha256": "fe5a4084c1692be6be3dcad9f4568f3c7b6236519e62f6a31273e3a11b5d83d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\export\\foregut.10d",
+      "bytes": 24064,
+      "sha256": "a01cc75ef0b52836b2bdaf79636253c84324374e349e0b0dcae5641c6536bd1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\export\\optic_slit.10d",
+      "bytes": 20032,
+      "sha256": "62902cb691631bbfd88c4fb498b856f91e14d8d6e6d775693448e93d847e45ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\a\\geometry\\export\\wall_mesh.10d",
+      "bytes": 188416,
+      "sha256": "eeaffe7eeb23a4730f7acc0fb63707bada7f76e1c0cd72ef9abde7c9b04afb87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\element.q42",
+      "bytes": 10294,
+      "sha256": "2e74fcca9bad72fb4fbf5cd6bb6fc3ddba96597a78aed724de1fc1e6215d9b64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.q42",
+      "bytes": 10294,
+      "sha256": "433582086e808c987b4437c8f340371c1087c54249ab1bcd43022a502a550528"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 10294,
+      "sha256": "2e74fcca9bad72fb4fbf5cd6bb6fc3ddba96597a78aed724de1fc1e6215d9b64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\human-embryo-cs14-to-cs18-pharyngeal-arches-optic-cup-mesonephric-ridge-and-digital-plate-skl2.q42",
+      "bytes": 10294,
+      "sha256": "433582086e808c987b4437c8f340371c1087c54249ab1bcd43022a502a550528"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\sections\\coronal-prosencephalic-mesencephalic.json",
+      "bytes": 1273,
+      "sha256": "5610c2f36215f0a2221256aca4a8755a15e1be4d51b6b64a8b074b14f23ba677"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\canonical\\strict\\export\\sections\\coronal-unilateral-optic-intraretinal-cleft.json",
+      "bytes": 1269,
+      "sha256": "0178d6130768582d100c2c7b8a8fa7967d1d0f08e9f521e9a2085e0e315c96dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-2\\export\\sections\\coronal-unilateral-optic-intraretinal-cleft.json",
+      "bytes": 1269,
+      "sha256": "0178d6130768582d100c2c7b8a8fa7967d1d0f08e9f521e9a2085e0e315c96dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1-head\\export\\sections\\coronal-prosencephalic-mesencephalic.json",
+      "bytes": 1273,
+      "sha256": "5610c2f36215f0a2221256aca4a8755a15e1be4d51b6b64a8b074b14f23ba677"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs14-cs18-r2\\attempts\\d\\field-1\\export\\sections\\coronal-prosencephalic-mesencephalic.json",
+      "bytes": 1291,
+      "sha256": "ab6a87e76921c115f377a136262016c7083988095aaa28bb1cf7743c1469d250"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
